@@ -1,5 +1,11 @@
 # claude-launcher
 
+> [!IMPORTANT]
+> **This project is archived and no longer maintained.** Use
+> [Rex](https://www.superlogical.com/rex) instead: a terminal with persistent
+> sessions across your machines, reachable from desktop and phone. It covers
+> what I built this for. Everything below is kept for reference.
+
 A small web UI that spawns **remote-controlled Claude Code sessions** in a
 directory + shell of your choice, and lists/kills them. You drive the sessions
 themselves from <https://claude.ai/code> or the mobile **Code** tab.
